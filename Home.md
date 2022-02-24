@@ -1,0 +1,2 @@
+Welcome to the PATTERN-RECOGNITION-OF-HANDWRITTEN-DIGITS-MNIST-DATASET wiki!
+Here is the notes
